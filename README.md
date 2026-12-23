@@ -1,67 +1,22 @@
-<div align="center">
+![Light_ · 暮色中的海岸与灯塔](./assets/lighthouse.svg)
 
-### Hi there, I'm Light 👋
+你好，我是 **Light**。2026 年拿到人工智能硕士学位后，我开始做 Java 后端开发。
 
-**Java 后端出身，正在往 AI + DevOps 方向探索**
+我喜欢逛 GitHub，也爱往 Obsidian 里存文章。最近在琢磨一个问题：只记得文章的大意，忘了标题，能不能让 AI 智能体帮我把原文翻出来？
 
-> _Code to automate, AI to elevate._
+### 我给自己写的工具
 
-------
+**[VaultLoom](https://github.com/Big-Light/vaultloom)**　`Python`　`Obsidian`  
+把知乎收藏夹里的文章转成可编辑的 Markdown，图片和 HTML 快照也一起存到本地，断网照样能读。
 
-[![Blog](https://img.shields.io/badge/Blog-xcfhbx.cn-blue?style=flat&logo=googlechrome&logoColor=white)](https://xcfhbx.cn/)
-[![Email](https://img.shields.io/badge/Email-xcf941743128@163.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:xcf941743128@163.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Big--Light-181717?style=flat&logo=github&logoColor=white)](https://github.com/Big-Light)
+**[GitHub Trending Push](https://github.com/Big-Light/github-trending-push)**　`JavaScript`　`GitHub Actions`  
+每天把过去 30 天没推荐过的热门项目发到 QQ，再把完整榜单和中文图片日报存进 Obsidian，方便回头翻。
 
-</div>
+### 我的算法笔记
 
-------
+**[LeetCode Hot 100 · ACM 模式](https://github.com/Big-Light/leetcode-hot100-ACM)**　`Java`  
+除了记录解题思路，我还给题解补上了输入输出处理，方便直接在本地跑测试样例。
 
-### About Me
+---
 
-- 🎓 渣硕在读，坐标广州
-- 💻 夯实 Java 后端基础，转型 AI 运维开发
-- 🔧 关注自动化运维、智能监控、AIOps 方向
-- 📖 坚持刷题与开源，保持技术手感
-
-------
-
-### Tech Stack
-
-<div align="center">
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat&logo=gnubash&logoColor=white)
-
-</div>
-
-------
-
-### Featured Projects
-
-<table>
-  <tr>
-    <td>
-      <h3><a href="https://github.com/Big-Light/leetcode-hot100-ACM">leetcode-hot100-ACM</a></h3>
-      <p>力扣 Hot 100 的 ACM 模式实现，夯实算法基本功</p>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/github/stars/Big-Light/leetcode-hot100-ACM?style=flat" />
-    </td>
-    <td>
-      <h3><a href="https://github.com/Big-Light/github-trending-push">github-trending-push</a></h3>
-      <p>每日自动爬取 GitHub Trending，通过 PushPlus 推送到微信</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=Big-Light&color=blue&style=flat&label=Profile+Views)
-
-</div>
+[个人博客](https://xcfhbx.cn/)　·　[给我写信](mailto:xcf941743128@163.com)

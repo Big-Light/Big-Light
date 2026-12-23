@@ -6,6 +6,9 @@
 
 ### 我给自己写的工具
 
+**[Quota Monitor](https://github.com/Big-Light/quota-monitor)**　`SwiftUI`　`macOS`  
+在 Mac 菜单栏看 Codex 的 5 小时和每周剩余额度。哪怕周额度提前重置，也能回头看上一周期用了多少。
+
 **[VaultLoom](https://github.com/Big-Light/vaultloom)**　`Python`　`Obsidian`  
 把知乎收藏夹里的文章转成可编辑的 Markdown，图片和 HTML 快照也一起存到本地，断网照样能读。
 
